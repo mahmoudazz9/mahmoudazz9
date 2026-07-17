@@ -41,6 +41,18 @@
 
 ---
 
+### 🚀 Featured Project
+
+<p align="center">
+  <a href="https://github.com/mahmoudazz9/progres-plus">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmoudazz9&repo=progres-plus&theme=default&hide_border=true" alt="Progres Plus"/>
+  </a>
+</p>
+
+**🎓 Progres Plus** — A multi-role academic management platform (student / teacher / admin) with grade tracking, an AI study assistant, grade appeals, and full French/Arabic/English support with RTL. Built with vanilla HTML, CSS & JavaScript.
+
+---
+
 ### 📊 GitHub Stats
 
 <p align="center">
