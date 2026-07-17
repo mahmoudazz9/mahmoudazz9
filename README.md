@@ -1,8 +1,7 @@
-<h1 align="center">Hi 👋, I'm Mahmoud Azzoune</h1>
-<h3 align="center">A passionate Web Developer, fresh Computer Science graduate 🎓</h3>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="30" />
+  <a href="https://github.com/mahmoudazz9">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Mahmoud+Azzoune;Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React;PHP+%7C+C+%7C+C%2B%2B+%7C+Java;Currently+learning+Python;Open+to+Job+%26+Internship+Opportunities" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
