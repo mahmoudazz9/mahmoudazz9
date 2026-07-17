@@ -1,6 +1,10 @@
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:56CCF2&height=180&section=header&text=Welcome%20to%20my%20Profile!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
+</p>
+
+<p align="center">
   <a href="https://github.com/mahmoudazz9">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=28&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Mahmoud+Azzoune;Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React;PHP+%7C+C+%7C+C%2B%2B+%7C+Java;Currently+learning+Python;Open+to+Job+%26+Internship+Opportunities" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=2500&pause=500&color=2F80ED&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Mahmoud+Azzoune;Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React;PHP+%7C+C+%7C+C%2B%2B+%7C+Java;Currently+learning+Python;Open+to+Job+%26+Internship+Opportunities" alt="Typing SVG" />
   </a>
 </p>
 
